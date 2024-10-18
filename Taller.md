@@ -4,6 +4,8 @@
 
 
 2.    Crear un proyecto con el IDE de programación Netbeans, llamado proyecto01, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
+<img width="1049" alt="Captura de pantalla 2024-10-17 203600" src="https://github.com/user-attachments/assets/7d6553b3-45e2-4407-b363-5151c86aa92d">
+
 
 3.    En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente dicha información al ejecutar el programa:
 
